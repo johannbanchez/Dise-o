@@ -3,109 +3,176 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Evento Tecnológico</title>
+    <title>Feria Tecnológica 2026</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #0f172a;
+            color: white;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2563eb, #7c3aed);
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        header h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 18px;
+        }
+
+        nav {
+            background-color: #1e293b;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #60a5fa;
+        }
+
+        main {
+            width: 85%;
+            margin: auto;
+            padding: 20px 0;
+        }
+
+        section, article, aside {
+            background-color: #1e293b;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            color: #60a5fa;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        li {
+            margin: 10px 0;
+        }
+
+        a {
+            color: #93c5fd;
+        }
+
+        .boton {
+            display: inline-block;
+            background-color: #2563eb;
+            color: white;
+            padding: 12px 18px;
+            text-decoration: none;
+            border-radius: 8px;
+            margin: 8px 5px;
+        }
+
+        .boton:hover {
+            background-color: #1d4ed8;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #475569;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #2563eb;
+        }
+
+        tr:nth-child(even) {
+            background-color: #334155;
+        }
+
+        footer {
+            background-color: #020617;
+            text-align: center;
+            padding: 25px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 28px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            main {
+                width: 92%;
+            }
+
+            table {
+                font-size: 12px;
+            }
+
+            th, td {
+                padding: 8px;
+            }
+        }
+    </style>
 </head>
 
 <body>
-<h1>Feria Tecnológica 2026</h1>
 
-<h2>Acerca del evento</h2>
-
-<p>
-    La Feria Tecnológica 2026 es un evento escolar dedicado
-    a mostrar proyectos relacionados con tecnología, programación
-    y desarrollo de soluciones digitales.
-</p>
-
-<h2>Objetivo</h2>
-
-<p>
-    Promover el interés de los estudiantes por la tecnología
-    y desarrollar habilidades para resolver problemas mediante
-    herramientas digitales.
-</p>
-<h2>Enlaces de interés</h2>
-
-<p>
-    Para conocer más sobre desarrollo web puedes consultar:
-</p>
-
-<a href="https://developer.mozilla.org/es/docs/Web/HTML">
-    Documentación de HTML
-</a>
-<a href="https://www.w3.org/" target="_blank">
-    Sitio web del W3C
-</a>
-<h2>Actividades</h2>
-
-<ul>
-    <li>Exposición de proyectos web</li>
-    <li>Demostración de aplicaciones</li>
-    <li>Taller de programación</li>
-    <li>Presentación de proyectos</li>
-</ul>
-<h2>Proceso de participación</h2>
-
-<ol>
-    <li>Registrar el proyecto.</li>
-    <li>Preparar la presentación.</li>
-    <li>Realizar pruebas.</li>
-    <li>Presentar el proyecto.</li>
-</ol>
-<h2>Horario del evento</h2>
-
-<table border="1">
-
-    <tr>
-        <th>Hora</th>
-        <th>Actividad</th>
-        <th>Lugar</th>
-    </tr>
-
-    <tr>
-        <td>09:00</td>
-        <td>Inauguración</td>
-        <td>Auditorio</td>
-    </tr>
-
-    <tr>
-        <td>10:00</td>
-        <td>Exposición de proyectos</td>
-        <td>Laboratorio</td>
-    </tr>
-
-    <tr>
-        <td>12:00</td>
-        <td>Taller de programación</td>
-        <td>Aula 5</td>
-    </tr>
-
-    <tr>
-        <td>14:00</td>
-        <td>Clausura</td>
-        <td>Auditorio</td>
-    </tr>
-
-</table>
-<header>
+<header id="inicio">
     <h1>Feria Tecnológica 2026</h1>
     <p>Innovación, creatividad y tecnología</p>
 </header>
+
 <nav>
     <a href="#inicio">Inicio</a>
+    <a href="#acerca">Acerca del evento</a>
     <a href="#actividades">Actividades</a>
     <a href="#horario">Horario</a>
     <a href="#contacto">Contacto</a>
 </nav>
+
 <main>
 
-    <section id="inicio">
+    <section id="acerca">
         <h2>Acerca del evento</h2>
 
         <p>
-            La Feria Tecnológica 2026 reúne proyectos
-            desarrollados por estudiantes interesados en
-            programación, diseño web y tecnología.
+            La Feria Tecnológica 2026 es un evento escolar dedicado
+            a mostrar proyectos relacionados con tecnología,
+            programación y desarrollo de soluciones digitales.
+        </p>
+
+        <h2>Objetivo</h2>
+
+        <p>
+            Promover el interés de los estudiantes por la tecnología
+            y desarrollar habilidades para resolver problemas mediante
+            herramientas digitales.
         </p>
     </section>
 
@@ -114,49 +181,111 @@
 
         <ul>
             <li>Exposición de proyectos web</li>
-            <li>Taller de programación</li>
             <li>Demostración de aplicaciones</li>
+            <li>Taller de programación</li>
             <li>Presentación de proyectos</li>
         </ul>
     </section>
+
+    <section>
+        <h2>Enlaces de interés</h2>
+
+        <p>
+            Para conocer más sobre desarrollo web puedes consultar
+            los siguientes sitios:
+        </p>
+
+        <a class="boton"
+           href="https://developer.mozilla.org/es/docs/Web/HTML"
+           target="_blank">
+            Documentación de HTML
+        </a>
+
+        <a class="boton"
+           href="https://www.w3.org/"
+           target="_blank">
+            Sitio web del W3C
+        </a>
+    </section>
+
+    <section>
+        <h2>Proceso de participación</h2>
+
+        <ol>
+            <li>Registrar el proyecto.</li>
+            <li>Preparar la presentación.</li>
+            <li>Realizar pruebas.</li>
+            <li>Presentar el proyecto.</li>
+        </ol>
+    </section>
+
+    <section id="horario">
+        <h2>Horario del evento</h2>
+
+        <table>
+            <tr>
+                <th>Hora</th>
+                <th>Actividad</th>
+                <th>Lugar</th>
+            </tr>
+
+            <tr>
+                <td>09:00</td>
+                <td>Inauguración</td>
+                <td>Auditorio</td>
+            </tr>
+
+            <tr>
+                <td>10:00</td>
+                <td>Exposición de proyectos</td>
+                <td>Laboratorio</td>
+            </tr>
+
+            <tr>
+                <td>12:00</td>
+                <td>Taller de programación</td>
+                <td>Aula 5</td>
+            </tr>
+
+            <tr>
+                <td>14:00</td>
+                <td>Clausura</td>
+                <td>Auditorio</td>
+            </tr>
+        </table>
+    </section>
+
     <article>
-    <h2>Proyecto destacado</h2>
+        <h2>Proyecto destacado</h2>
 
-    <p>
-        Uno de los proyectos participantes consiste en una
-        aplicación web para administrar actividades escolares.
-    </p>
+        <p>
+            Uno de los proyectos participantes consiste en una
+            aplicación web para administrar actividades escolares.
+            Este proyecto busca facilitar la organización de tareas
+            y mejorar el control de las actividades.
+        </p>
 
-    <a href="#">
-        Leer más sobre el proyecto
-    </a>
-</article>
-<aside>
-    <h2>Información adicional</h2>
+        <a href="#" class="boton">Leer más sobre el proyecto</a>
+    </article>
 
-    <p>
-        Los estudiantes deberán presentar sus proyectos
-        utilizando una explicación clara de su funcionamiento.
-    </p>
-</aside>
-<footer id="contacto">
+    <aside>
+        <h2>Información adicional</h2>
 
-    <p>
-        Feria Tecnológica 2026
-    </p>
-
-    <p>
-        Escuela de Educación Media Superior
-    </p>
-
-    <p>
-        Contacto: tecnologia@ejemplo.edu.mx
-    </p>
-
-</footer>
-
+        <p>
+            Los estudiantes deberán presentar sus proyectos
+            utilizando una explicación clara de su funcionamiento
+            y mostrando cómo fueron desarrollados.
+        </p>
+    </aside>
 
 </main>
+
+<footer id="contacto">
+    <p><strong>Feria Tecnológica 2026</strong></p>
+    <p>Escuela de Educación Media Superior</p>
+    <p>Contacto: tecnologia@ejemplo.edu.mx</p>
+    <p>© 2026 - Todos los derechos reservados</p>
+</footer>
 
 </body>
 </html>
